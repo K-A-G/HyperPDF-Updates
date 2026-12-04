@@ -1,7 +1,7 @@
 {
-  "version": "0.1.21",
-  "published_at": "2026-12-02",
+  "version": "0.1.22",
+  "published_at": "2026-12-04",
   "release_notes": "Replace this with the notes for the release.",
-  "installer_url": "https://github.com/K-A-G/HyperPDF-Updates/releases/download/v0.1.21/HyperPDF_Reader_Setup.exe",
+  "installer_url": "https://github.com/K-A-G/HyperPDF-Updates/releases/download/v0.1.22/HyperPDF_Reader_Setup.exe",
   "sha256": "f1a9758a536aee028b9a027af7e4b637e5c8cb62bcfd657e2f77f371558cb0c7"
 }
